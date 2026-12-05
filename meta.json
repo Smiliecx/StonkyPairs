@@ -1,0 +1,11 @@
+{
+  "downloaded_at_utc": "2026-12-05T20:02:57+00:00",
+  "first_date": "2020-12-07",
+  "last_date": "2026-12-04",
+  "n_tickers": 558,
+  "n_days": 1506,
+  "failed": [
+    "AES",
+    "TECH"
+  ]
+}
